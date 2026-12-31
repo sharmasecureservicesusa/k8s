@@ -1,14 +1,6 @@
 name: Publish helm chart
 
-on:
-  push:
-    branches:
-      - master
-    paths:
-      - 'charts/**' 
-      - '.github/**'     
-      - 'deploy/manifests/**'    
-      
+on: workflow_dispatch
 jobs:
   build:
 
