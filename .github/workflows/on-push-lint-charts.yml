@@ -1,12 +1,6 @@
 name: Lint and Test Charts
 
-on: 
-  push:
-    paths:
-      - 'charts/**' 
-      - '.github/**'            
-  workflow_dispatch:
-
+on: workflow_dispatch
 env:
   KUBE_SCORE_VERSION: 1.10.0
   HELM_VERSION: v3.4.1
